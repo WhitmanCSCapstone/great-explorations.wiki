@@ -2,6 +2,8 @@ Like all dynamic systems, teams have life-cycles. It is important to consider th
 
 Collaborative planning is a framework designed to initiate a conversation that helps transition a team from individual orientations to that of a collective. It helps develop a shared understanding and accountability for how you want to work together to best leverage your individual preferences, strengths, and goals towards an innovative joint outcome. Your collaborative plan is a dynamic repository of your shared agreements that you can refer to and update as you learn more about each other and the project.
 
+_Note this repository is public. If there is information you prefer not to write here, you can write it on Slack instead. In particular, don't put phone numbers in this document!_
+
 ## Team Name
 
 _Choose a name for your team and write it here._
