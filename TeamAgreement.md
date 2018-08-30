@@ -38,7 +38,7 @@ Capture your understandings here:
 
 Discuss your collective learning goals for the capstone project. What do you want to gain from the experience? What would make you proud of your work as a team?
 
-_Write 2-3 sentences here that capture your shared agreement._
+_Create a finished, usable product by the end that is worth maintaining after we depart. Learn more about algorithms in a practical setting._
 
 ## Team Coordination
 
