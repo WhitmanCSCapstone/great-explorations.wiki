@@ -29,11 +29,10 @@ Capture your understandings here:
 
 What do you each hope to learn or gain from the CS capstone? What would make you proud of your individual contributions?
 Capture your understandings here:
-* _Team Member 1: ..._
-* _Team Member 2: ..._
-* _Team Member 3: ..._
-* _Team Member 4: ..._
-* _Team Member 5: ..._
+* _Kirk: how agile methodology works; DevOps; help teammates fulfill tasks_
+* _Nelson: make a positive contribution; get the project done_
+* _Jack: more knowledge in creating a full on project; real world application; get a good project out; get along_
+* _Melissa: start from scratch on practical application; produce something not only finished but usable_
 
 ## Team Goals
 
