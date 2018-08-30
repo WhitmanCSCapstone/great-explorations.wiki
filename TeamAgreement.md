@@ -44,7 +44,7 @@ _Create a finished, usable product by the end that is worth maintaining after we
 
 Discuss any preferences for when you like to work, the technologies you might use to coordinate between meetings, your expectations for responsiveness, and any constraints that might limit when you are available. Consider potential roles you might need to coordinate your work during meetings or between meetings (scribe, contrarian, discussion facilitator, project coordinator, client contact, version control expert, etc.) 
 
-_Capture your thoughts here._
+_Evening probably doesn't work super well, but night is a possibility. Try to have advisor meetings during the day, if possible. Communicate mainly through slack. Keep everyone in the loop with client contact (email chain). Switch people for writing logs, and add logs to a wiki folder._
 
 ## Idiosyncracies
 Have each team member finish the following prompts:
