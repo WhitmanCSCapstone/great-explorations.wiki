@@ -20,10 +20,10 @@ _Openness to ideas and safe environment for taking risks and making mistakes. He
 
 Discuss your prior experiences as relevant to the CS capstone in general and your project in particular.
 Capture your understandings here:
-* _Kirk: good at writing scripts and makefiles to automate tasks; architecture (C++)_
+* _Kirk: good at writing scripts and makefiles to automate tasks; architecture (C++); documentation_
 * _Nelson: open to suggestions/good to work with; a little web programming experience_
 * _Jack: fits manager role; good with python; C#_
-* _Melissa: pick things up quickly; good at algorithms; python, C++_
+* _Melissa: pick things up quickly; good at algorithms; python, C++; documentation_
 
 ## Individual goals
 
