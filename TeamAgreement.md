@@ -6,7 +6,7 @@ _Note this repository is public. If there is information you prefer not to write
 
 ## Team Name
 
-_Choose a name for your team and write it here._
+_SegFault_
 
 ## Collaborative Climate
 
