@@ -14,7 +14,7 @@ A collaborative climate engenders balanced communication within the team, thorou
 
 Discuss a previous team experience you've had in which the team cultivated a strong collaborative climate. What behaviors contributed to creating this type of team climate? What behaviors are important to your capstone team for building a collaborative climate?
 
-_Write a paragraph here that captures your collective understanding of how you will create a collaborative climate._
+_Openness to ideas and safe environment for taking risks and making mistakes. Helping each other is extremely important. Communication is key! Not being afraid to communicate early on._
 
 ## Individual strengths
 
