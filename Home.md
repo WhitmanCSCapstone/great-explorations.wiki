@@ -4,3 +4,4 @@ Welcome to the great-explorations wiki!
 * [[TeamAgreement]]
 * [[PlanningNotes]]
 * [[Daily Notes]]
+* [[User Stories]]
