@@ -22,4 +22,5 @@ What We Need To Improve On:
 
 Meeting with Janet on September 13:
 * Update on using NodeJS and ReactJS
-
+* Investigate using Google Apps Script for sorting backend
+* Discuss activity details with Ruth and Heidi next week
