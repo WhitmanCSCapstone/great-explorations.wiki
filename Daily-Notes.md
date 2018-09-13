@@ -8,3 +8,18 @@ Questions to ask Ruth about project in initial client meeting (Tuesday, Sept 2):
 
 Questions for Janet (meeting on Thursday, Sept 4):
 * With our limited web experience, what is the best way for us to learn enough to get us started in this limited time frame?
+
+_Wednesday, September 12_
+
+What We've Done Well:
+* Accomplished goals for last two weeks
+* Have future goals
+* Good communication
+
+What We Need To Improve On:
+* Experiment with actual code
+* Figure out how we'll work together with coding
+
+Meeting with Janet on September 13:
+* Update on using NodeJS and ReactJS
+
