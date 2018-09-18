@@ -10,7 +10,7 @@ Parents
 * Email reminders about the date of the event, registration confirmation, and workshop assignments
 
 Organizers
-* Website to register and sort girls more efficiently
+* Simple website with registration page and workshop information
 * Automate sorting using an algorithm to be more equitable
-* Accessible spreadsheet 
+* Accessible Google Sheets spreadsheet 
 * Email notification upon scholarship request
