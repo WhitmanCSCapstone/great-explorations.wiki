@@ -24,3 +24,18 @@ Meeting with Janet on September 13:
 * Update on using NodeJS and ReactJS
 * Investigate using Google Apps Script for sorting backend
 * Discuss activity details with Ruth and Heidi next week
+
+_Tuesday, September 18_
+
+Meeting with Heidi and Ruth
+* Completely scrap friend idea
+* Using NodeJS and ReactJS for website, and Google Sheets with end information
+* Send them a timeline/calendar for project goals & when we need data & other decisions
+* Different workshops have different max sizes
+* Receive sample data, both about girls and workshops
+* Make putting in new workshop data easy for future years
+* Reach out to Janet about Computer Science workshop
+* Add optional free and reduced lunch/minority in the algorithm to see whether equity is there
+* No emails with workshop information, definitely reminder emails
+* Another meeting two weeks from now (October 2, 9am)
+
