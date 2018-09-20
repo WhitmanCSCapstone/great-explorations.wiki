@@ -7,7 +7,7 @@ Parents
 * Accessible information about the event, such as date, location, time, names of instructors and workshops
 * Easy payment method, such as PayPal, and availability of scholarship request
 
-  * Want to be able to request a scholarship from the registration page
+  * Be able to request a scholarship from the registration page
 
 * Email reminders about the date of the event and registration confirmation
 
