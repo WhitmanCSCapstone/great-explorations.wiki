@@ -9,7 +9,7 @@ Parents
 
   * Be able to request a scholarship from the registration page
 
-* Email reminders about the date of the event and registration confirmation
+* Receive email reminders about the date of the event and registration confirmation
 
 Organizers
 * Simple website with registration page and workshop information
