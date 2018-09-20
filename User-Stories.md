@@ -1,5 +1,5 @@
 Parents
-* Simple website to easily register my child (and friend)
+* Simple website to easily register my child
 
   * Need to be able to input email, name of child, and address on the registration page
   * Want to pick six workshops and rank them
