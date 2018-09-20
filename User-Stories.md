@@ -7,7 +7,7 @@ Parents
 
 * Accessible information about the event, such as date, location, time, names of instructors and workshops
 * Easy payment method, such as PayPal, and availability of scholarship request
-* Email reminders about the date of the event, registration confirmation, and workshop assignments
+* Email reminders about the date of the event and registration confirmation
 
 Organizers
 * Simple website with registration page and workshop information
