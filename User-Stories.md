@@ -16,4 +16,7 @@ Organizers
 * Automate sorting using an algorithm to be more equitable
 * Accessible Google Sheets spreadsheet 
 * Email notification upon scholarship request
+
+  * TODO: Ask how Organizers respond to scholarships
+
 * Be able to broadcast reminder emails for parents
