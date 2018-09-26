@@ -16,11 +16,10 @@ As a parent I want...
 * To receive email registration confirmation so I know my daughter is in the workshops. 
 
 As an organizer I want...
-* Simple website with registration page and workshop information
-* Automate sorting using an algorithm to be more equitable
-* Accessible Google Sheets spreadsheet 
-* Email notification upon scholarship request
+* A simple website with registration page and workshop information so that anyone can access the information
+* An automate sorting using an algorithm so that it is more equitable
+* Accessible Google Sheets spreadsheet so that I can access it before the event
+* An email notification upon scholarship request so that I can approve it
 
-  * TODO: Ask how Organizers respond to scholarships
 
-* Be able to broadcast reminder emails for parents
+* To be able to broadcast reminder emails for parents so that they show up
