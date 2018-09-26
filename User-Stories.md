@@ -1,3 +1,5 @@
+Format: As a (role) I want to (goal) so that (reason).
+
 Parents
 * Simple website to easily register my child
 
