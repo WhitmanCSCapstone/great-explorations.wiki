@@ -1,6 +1,6 @@
 Format: As a (role) I want to (goal) so that (reason).
 
-Parents
+As a parent I want...
 * Simple website to easily register my child
 
   * Need to be able to input email, name of child, and address on the registration page
@@ -13,7 +13,7 @@ Parents
 
 * Receive email reminders about the date of the event and registration confirmation
 
-Organizers
+As an organizer I want...
 * Simple website with registration page and workshop information
 * Automate sorting using an algorithm to be more equitable
 * Accessible Google Sheets spreadsheet 
