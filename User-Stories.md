@@ -20,6 +20,8 @@ As an organizer I want...
 * An automate sorting using an algorithm so that it is more equitable
 * Accessible Google Sheets spreadsheet so that I can access it before the event
 * An email notification upon scholarship request so that I can approve it
+* To be able to update workshop catalog by changing a Google Sheets spreadsheet so that we can easily change the website for future years
+
 
 
 * To be able to broadcast reminder emails for parents so that they show up
