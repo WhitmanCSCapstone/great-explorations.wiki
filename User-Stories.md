@@ -4,7 +4,7 @@ As a parent I want...
 * A simple website so that I can easily register my child
 
   * To be able to input email, name of child, and address on the registration page so that I can be contacted with confirmation and the appropriate information 
-  * To pick six workshops and rank them so that my daughter can have one of her top 6 choices
+  * To pick six workshops and rank them so that my daughter can have three of her top 6 choices
 
 * Accessible information about the event, such as date, location, time, names of instructors and workshops so that my daughter and I can have the information in order to decide on which classes she wants. 
 * Easy payment method, such as PayPal, so that I can hold my daughters spot easily
