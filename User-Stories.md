@@ -22,3 +22,4 @@ As an organizer I want...
 * Accessible Google Sheets of girls' registration data, workshop preferences, and workshop assignments so that I can access it before and during the event
 * An email notification upon scholarship request so that I can approve it
 * To be able to broadcast reminder emails for parents so that they show up
+* POSSIBLE: to see assignment metrics such as how many girls got their first choice, etc
