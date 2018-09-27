@@ -18,7 +18,7 @@ As a parent I want...
 As an organizer I want...
 * A simple website with registration page and workshop information so that anyone can access the information
 * To be able to easily publish and update workshop information from a Google Sheet so that little-to-no code has to be changed in the future
-* An automated matching/assignment algorithm so that it is more equitable
-* Accessible Google Sheets spreadsheet so that I can access it before the event
+* An automated algorithm for assigning girls to workshops so that it is more equitable
+* Accessible Google Sheets girls' registration data so that I can access it before the event
 * An email notification upon scholarship request so that I can approve it
 * To be able to broadcast reminder emails for parents so that they show up
