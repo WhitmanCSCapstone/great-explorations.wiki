@@ -46,3 +46,19 @@ Tentative Schedule
 * October 30: need past workshop information and registration data
 * November 13 (before Thanksgiving break): full website and registration page
 * Post-Thanksgiving break: implement simple algorithm such as first-come first-serve
+
+_Tuesday, October 2_
+
+Meeting with Ruth and Carol
+* Want all info from original spreadsheet in registration form
+* Need easily manipulatable spreadsheet with headers
+* Anticipate need for parents to drop off money instead of pay online
+* Credit card or e check (without leaving website)
+* Waiting list after certain number of registrants (& notification about being on waitlist)
+* Spanish version of website?
+* Second page of workshops in Spanish, but one registration page with both English and Spanish
+* Distort old data?
+* Specify if girls have gone to the workshop event before (GE 2017 - two year ago)
+
+Next meeting: October 16, 8:15am
+
