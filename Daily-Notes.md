@@ -39,3 +39,10 @@ Meeting with Heidi and Ruth
 * No emails with workshop information, definitely reminder emails
 * Another meeting two weeks from now (October 2, 9am)
 
+_Monday, October 1_
+
+Tentative Schedule
+* October 16: have working vertical slice website
+* October 30: need past workshop information and registration data
+* November 13 (before Thanksgiving break): full website and registration page
+* Post-Thanksgiving break: implement simple algorithm such as first-come first-serve
