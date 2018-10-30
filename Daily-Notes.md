@@ -68,3 +68,5 @@ Meeting with Ruth and Carol
 * For algorithms: will just need to change the metric of what constitutes a good matching
 * To start, we want the metric to maximize number of girls who get their first choice.
 * Create level playing field for matching girls to algorithm by randomizing first.
+* Research how to get domain name
+* Retype email: just another cell, no verification
