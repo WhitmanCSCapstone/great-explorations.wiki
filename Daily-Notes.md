@@ -58,7 +58,13 @@ Meeting with Ruth and Carol
 * Spanish version of website?
 * Second page of workshops in Spanish, but one registration page with both English and Spanish
 * Distort old data?
-* Specify if girls have gone to the workshop event before (GE 2017 - two year ago)
+* Specify if girls have gone to the workshop event before (GE 2017 - two years ago)
 
 Next meeting: October 16, 8:15am
 
+_Tuesday, October 30_
+
+Meeting with Ruth and Carol
+* For algorithms: will just need to change the metric of what constitutes a good matching
+* To start, we want the metric to maximize number of girls who get their first choice.
+* Create level playing field for matching girls to algorithm by randomizing first.
