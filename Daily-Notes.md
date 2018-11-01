@@ -70,3 +70,10 @@ Meeting with Ruth and Carol
 * Create level playing field for matching girls to algorithm by randomizing first.
 * Research how to get domain name
 * Retype email: just another cell, no verification
+
+_Wednesday, Oct 31_
+Domain Name Ideas:
+* GreatExplorationsWA.com, .net, .org
+* WallaWallaGE.com, .net, .org
+* GEWallaWalla.com, .net, .org
+* GEWW.org
