@@ -71,7 +71,7 @@ Meeting with Ruth and Carol
 * Research how to get domain name
 * Retype email: just another cell, no verification
 
-_Wednesday, Oct 31_
+_Wednesday, Oct 31_  
 Domain Name Ideas:
 * GreatExplorationsWA.com, .net, .org
 * WallaWallaGE.com, .net, .org
