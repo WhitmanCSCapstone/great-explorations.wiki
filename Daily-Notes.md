@@ -91,4 +91,9 @@ Questions and comments for Ruth and Carol
 * Precise date for finished website--note that the algorithm doesn't need to be done at the same time
 * Domain name--about $12/year
 
+Google form feedback
+* Phrasing to go along with non-required email field
+* Workshops--still can select the same workshop in multiple rankings
+* Need specific information on dropping money off at the YMCA
+* Need specific information on scholarship request--what do you want to tell the parents before they hit submit?
 
