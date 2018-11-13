@@ -106,3 +106,5 @@ Meeting with Ruth and Carol
 * Workshop number next to titles on web page and in form (e.g. "[1] Art of the Pendulum")
 * Yes, require filling all six choices
 * If user filled same workshop for all six choices, make sure she isn't assigned to same workshop multiple times
+* For scholarship, let user know they will hear back. Also assure them that their registration has been submitted
+* For cash/check, have "Pay To" information, make sure girl's name is somewhere in Memo or on slip of paper, etc
