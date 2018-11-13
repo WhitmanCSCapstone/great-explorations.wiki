@@ -116,3 +116,4 @@ Meeting with Ruth and Carol
 
 * FAQ page
 * Keynote speaker page
+* On front page, instructions to ensure no one registers twice
