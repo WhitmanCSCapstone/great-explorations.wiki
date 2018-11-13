@@ -103,4 +103,4 @@ Meeting with Ruth and Carol
 * Email address text: leave as is, polish text?
 * Ask for child's cell phone number too (optional, but home/parent # required)
 * Text note under contact information title: information won't be shared etc.
-* Workshop number next to titles on webpage and in form (e.g. "[1] Art of the Pendulum")
+* Workshop number next to titles on web page and in form (e.g. "[1] Art of the Pendulum")
