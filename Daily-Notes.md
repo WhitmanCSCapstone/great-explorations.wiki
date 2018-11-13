@@ -97,3 +97,9 @@ Google form feedback
 * Need specific information on dropping money off at the YMCA
 * Need specific information on scholarship request--what do you want to tell the parents before they hit submit?
 
+_Tuesday, November 13_
+
+Meeting with Ruth and Carol
+* Email address text: leave as is, polish text?
+* Ask for child's cell phone number too
+* Text note under contact information title: information won't be shared etc.
