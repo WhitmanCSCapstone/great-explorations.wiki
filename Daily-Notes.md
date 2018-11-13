@@ -78,3 +78,11 @@ Domain Name Ideas:
 * WallaWallaGE.com, .net, .org
 * GEWallaWalla.com, .net, .org
 * GEWW.org
+
+_Monday, November 12_
+
+Questions and comments for Ruth and Carol
+* Go through google form with them and take down their feedback
+* Home page versus registration page
+* Double check that they like having the workshops on the same page as the registration form
+* Get general feedback on image scroll, welcome page, workshop grid
