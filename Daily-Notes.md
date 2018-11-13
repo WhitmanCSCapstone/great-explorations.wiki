@@ -118,3 +118,5 @@ Meeting with Ruth and Carol
 * Keynote speaker page
 * On front page, instructions to ensure no one registers twice
 * Hidden feature: If BOTH name and email exact match, overwrite older registration data
+* Initial user testing begins Nov 19
+* DEPLOY WEBSITE AND FORM IN FEBRUARY
