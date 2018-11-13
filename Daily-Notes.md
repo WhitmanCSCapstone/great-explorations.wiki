@@ -117,3 +117,4 @@ Meeting with Ruth and Carol
 * FAQ page
 * Keynote speaker page
 * On front page, instructions to ensure no one registers twice
+* Hidden feature: If BOTH name and email exact match, overwrite older registration data
