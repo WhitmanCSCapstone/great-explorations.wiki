@@ -83,6 +83,12 @@ _Monday, November 12_
 
 Questions and comments for Ruth and Carol
 * Go through google form with them and take down their feedback
-* Home page versus registration page
+* Home page versus registration page--what should be on the landing page? where should registration be?
 * Double check that they like having the workshops on the same page as the registration form
 * Get general feedback on image scroll, welcome page, workshop grid
+* PayPal-- creating account, make it a personal fundraiser
+* Google/gmail account for spreadsheets
+* Precise date for finished website--note that the algorithm doesn't need to be done at the same time
+* Domain name--about $12/year
+
+
