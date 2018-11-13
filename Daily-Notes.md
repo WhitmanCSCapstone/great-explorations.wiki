@@ -109,3 +109,4 @@ Meeting with Ruth and Carol
 * For scholarship, let user know they will hear back. Also assure them that their registration has been submitted
 * For cash/check, have "Pay To" information, make sure girl's name is somewhere in Memo or on slip of paper, etc
 * For paying in person at YWCA: similar to cash/check info, make sure girl's name is known
+* "Scroll down to register" text. More instructions on website in general
