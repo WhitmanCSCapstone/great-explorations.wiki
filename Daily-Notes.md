@@ -108,3 +108,4 @@ Meeting with Ruth and Carol
 * If user filled same workshop for all six choices, make sure she isn't assigned to same workshop multiple times
 * For scholarship, let user know they will hear back. Also assure them that their registration has been submitted
 * For cash/check, have "Pay To" information, make sure girl's name is somewhere in Memo or on slip of paper, etc
+* For paying in person at YWCA: similar to cash/check info, make sure girl's name is known
