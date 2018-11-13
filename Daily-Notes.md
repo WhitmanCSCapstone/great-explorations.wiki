@@ -104,3 +104,5 @@ Meeting with Ruth and Carol
 * Ask for child's cell phone number too (optional, but home/parent # required)
 * Text note under contact information title: information won't be shared etc.
 * Workshop number next to titles on web page and in form (e.g. "[1] Art of the Pendulum")
+* Yes, require filling all six choices
+* If user filled same workshop for all six choices, make sure she isn't assigned to same workshop multiple times
