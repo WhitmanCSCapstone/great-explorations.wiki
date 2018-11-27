@@ -120,3 +120,8 @@ Meeting with Ruth and Carol
 * Hidden feature: If BOTH name and email exact match, overwrite older registration data
 * Initial user testing begins Nov 19
 * DEPLOY WEBSITE AND FORM IN FEBRUARY
+
+_Tuesday, November 27_
+
+* Have first form registration page be the picking of workshops
+* 
