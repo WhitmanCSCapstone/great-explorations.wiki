@@ -125,3 +125,4 @@ _Tuesday, November 27_
 
 * Have first form registration page be the picking of workshops
 * Awaiting Ruth, Heidi, and team, for PayPal, page text, etc
+* Will likely need to fix blank page bug, will possibly host on subpage of existing website
