@@ -124,4 +124,4 @@ Meeting with Ruth and Carol
 _Tuesday, November 27_
 
 * Have first form registration page be the picking of workshops
-* 
+* Awaiting Ruth, Heidi, etc for PayPal, page text, etc
