@@ -127,3 +127,10 @@ Meeting with Ruth and Carol
 * Have first form registration page be the picking of workshops
 * Awaiting Ruth, Carol, and team, for PayPal, page text, etc
 * Will likely need to fix blank page bug, will possibly host on subpage of existing website
+
+_Tuesday, January 22_
+
+* February 4th website deadline
+* Need ability to select specific girls to guarantee placement in their top choices
+* Document! Ideally require little or no code modification for website updates (i.e. pull all text/images off of a Google spreadsheet)
+* 
