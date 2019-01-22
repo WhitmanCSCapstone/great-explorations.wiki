@@ -133,4 +133,5 @@ _Tuesday, January 22_
 * February 4th website deadline
 * Need ability to select specific girls to guarantee placement in their top choices
 * Document! Ideally require little or no code modification for website updates (i.e. pull all text/images off of a Google spreadsheet)
-* 
+* If workshop n is dropped, do not change the numbers for workshops >n
+* Have a download link for brochure pdf
