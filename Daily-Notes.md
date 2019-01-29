@@ -135,3 +135,11 @@ _Tuesday, January 22_
 * Document! Ideally require little or no code modification for website updates (i.e. pull all text/images off of a Google spreadsheet)
 * If workshop n is dropped, do not change the numbers for workshops >n
 * Have a download link for brochure pdf
+
+_Tuesday, January 29_
+
+* Spanish translation will probably just be a Spanish tab with a translated brochure
+* Have the PayPal link be shown after hitting the submit button
+* Required: send confirmation email if email provided and remind them about workshop information and payment methods
+* Payment accompanying information: name, home phone, school, grade
+* Have payment information be at every location it needs to be (form just before submit, form just after submit, confirmation email, payment tab)
