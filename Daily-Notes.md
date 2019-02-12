@@ -151,3 +151,4 @@ _Tuesday, February 12_
 * No need to prioritize girls getting ONLY workshops of their 6 preferences
 * Classes should be filled at least `floor(capacity*0.8)`
 * Or... instead of using "magic numbers", determine this ratio via dividing total girls and total workshop seats
+* Move forward with making sure returning girls do not get assigned to attended 2017 workshops again
