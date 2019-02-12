@@ -143,3 +143,11 @@ _Tuesday, January 29_
 * Required: send confirmation email if email provided and remind them about workshop information and payment methods
 * Payment accompanying information: name, home phone, school, grade
 * Have payment information be at every location it needs to be (form just before submit, form just after submit, confirmation email, payment tab)
+
+_Tuesday, February 12_
+
+* Add brochures to website now
+* Entire website translation almost done!
+* No need to prioritize girls getting ONLY workshops of their 6 preferences
+* Classes should be filled at least `floor(capacity*0.8)`
+* Or... instead of using "magic numbers", determine this ratio via dividing total girls and total workshop seats
