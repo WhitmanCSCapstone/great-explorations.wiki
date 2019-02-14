@@ -147,7 +147,8 @@ _Tuesday, January 29_
 _Tuesday, February 12_
 
 * Add brochures to website now
-* Entire website translation almost done!
+* Entire website translation almost done
+* If paying online ask for name on credit card in form
 * No need to prioritize girls getting ONLY workshops of their 6 preferences
 * Classes should be filled at least `floor(capacity*0.8)`
 * Or... instead of using "magic numbers", determine this ratio via dividing total girls and total workshop seats
