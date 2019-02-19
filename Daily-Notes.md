@@ -153,3 +153,13 @@ _Tuesday, February 12_
 * Classes should be filled at least `floor(capacity*0.8)`
 * Or... instead of using "magic numbers", determine this ratio via dividing total girls and total workshop seats
 * Move forward with making sure returning girls do not get assigned to attended 2017 workshops again
+
+_Tuesday, February 12_
+
+* Want Excel if possible
+* Names, three assignments with name of class and number 
+* They are getting us capacities, maybe email Carol later to confirm
+* A couple girls will be pre-assigned classes
+* Editing girls responses?? Maybe just by case at end, so few cases
+* Sheet with first 300 girls assigned, load it in and then try and assign next 100
+* Maybe load all 450 girls and just give last girls who register late pre-assigned classes
