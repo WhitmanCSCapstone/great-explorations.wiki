@@ -1,7 +1,7 @@
 Welcome to the great-explorations wiki!
 
-* [[ProjectDescription]]
-* [[TeamAgreement]]
-* [[PlanningNotes]]
+* [[Project Description]]
+* [[Team Agreement]]
+* [[Planning Notes]]
 * [[Daily Notes]]
 * [[User Stories]]
